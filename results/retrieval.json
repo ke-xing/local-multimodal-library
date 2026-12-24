@@ -1,0 +1,458 @@
+{
+  "paper": {
+    "queries": [
+      {
+        "query": "通过残差连接训练非常深的卷积网络进行图像识别",
+        "expected": "1512.03385",
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "1512.03385.pdf",
+            "score": 0.85216,
+            "page": 1,
+            "snippet": "s that a deeper model should produce no higher training error than its shallower counterpart. But experiments show that our current solvers on hand are unable to find solutions that 1. Introduction Deep convolutional neural networ",
+            "relevant": true
+          },
+          {
+            "file": "2006.11239.pdf",
+            "score": 0.84976,
+            "page": 2,
+            "snippet": "p✓ (xt 1 |xt ) ! <latexit sha1_base64=\"l4LvSgM7PR7I/kkuy5soikK4gpU=\">AAAEoXictVLditNAFE7XqGv92a5eejOYLexKLU0VFKRQ9EYvhCrb3YUklOlk2g6dnzBzYrcb8zK+lU/gazhJK6atuiB4YODM+T/n+8YJZwY6nW+1vRvuzVu39+/U7967/+CgcfjwzKhUEzokiit9McaGcibpEBhwe",
+            "relevant": false
+          },
+          {
+            "file": "2103.00020.pdf",
+            "score": 0.84734,
+            "page": 31,
+            "snippet": "nference on Computer Vision and Pattern Recognition, pp. 951–958. IEEE, 2009. Larochelle, H., Erhan, D., and Bengio, Y. Zero-data learning of new tasks. 2008. Le, Q. and Mikolov, T. Distributed representations of sentences and doc",
+            "relevant": false
+          },
+          {
+            "file": "2005.12872.pdf",
+            "score": 0.84515,
+            "page": 17,
+            "snippet": "l years of improvements to cope with similar issues, and we expect future work to successfully address them for DETR. 6 Acknowledgements We thank Sainbayar Sukhbaatar, Piotr Bojanowski, Natalia Neverova, David Lopez-Paz, Guillaume",
+            "relevant": false
+          },
+          {
+            "file": "2606.19348.pdf",
+            "score": 0.84439,
+            "page": 58,
+            "snippet": "6.94 0 66.07 0 72.32 0 50.00 0 53.49 0 26.67 0 74.07 0 62.50 0 47.83 0 55.56 0 33.33 0 100.00 0 50.00 38.82 43.87 36.95 44.55 31.58 32.26 33.93 27.68 50.00 46.51 73.33 25.93 37.50 52.17 44.44 66.67 0.00 50.00 0.60 0.45 0.74 0.50 1",
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "完全使用自注意力、取消循环层的机器翻译架构",
+        "expected": "1706.03762",
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "1706.03762.pdf",
+            "score": 0.86569,
+            "page": 10,
+            "snippet": "r fruitful comments, corrections and inspiration. References [1] Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton. Layer normalization. arXiv preprint arXiv:1607.06450, 2016. [2] Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Be",
+            "relevant": true
+          },
+          {
+            "file": "2005.12872.pdf",
+            "score": 0.85411,
+            "page": 17,
+            "snippet": "l years of improvements to cope with similar issues, and we expect future work to successfully address them for DETR. 6 Acknowledgements We thank Sainbayar Sukhbaatar, Piotr Bojanowski, Natalia Neverova, David Lopez-Paz, Guillaume",
+            "relevant": false
+          },
+          {
+            "file": "2006.11239.pdf",
+            "score": 0.85221,
+            "page": 2,
+            "snippet": "p✓ (xt 1 |xt ) ! <latexit sha1_base64=\"l4LvSgM7PR7I/kkuy5soikK4gpU=\">AAAEoXictVLditNAFE7XqGv92a5eejOYLexKLU0VFKRQ9EYvhCrb3YUklOlk2g6dnzBzYrcb8zK+lU/gazhJK6atuiB4YODM+T/n+8YJZwY6nW+1vRvuzVu39+/U7967/+CgcfjwzKhUEzokiit9McaGcibpEBhwe",
+            "relevant": false
+          },
+          {
+            "file": "2501.12948.pdf",
+            "score": 0.85129,
+            "page": 85,
+            "snippet": "e robust and challenging multi-task language understanding benchmark. In A. Globersons, L. Mackey, D. Belgrave, A. Fan, U. Paquet, J. M. Tomczak, and C. Zhang, editors, Advances in Neural Information Processing Systems 38: Annual ",
+            "relevant": false
+          },
+          {
+            "file": "2606.19348.pdf",
+            "score": 0.84703,
+            "page": 52,
+            "snippet": ". Browsecomp: A simple yet challenging benchmark for browsing agents. arXiv preprint arXiv:2504.12516, 2025. T. Wei, J. Luan, W. Liu, S. Dong, and B. Wang. Cmath: Can your language model pass chinese elementary school math test?, ",
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "masked language modeling and next sentence prediction for bidirectional pretraining",
+        "expected": "1810.04805",
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "1810.04805.pdf",
+            "score": 0.91962,
+            "page": 2,
+            "snippet": "word based only on its context. Unlike left-toright language model pre-training, the MLM objective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer. In",
+            "relevant": true
+          },
+          {
+            "file": "2111.06377.pdf",
+            "score": 0.87461,
+            "page": 3,
+            "snippet": ", and a decoder that reconstructs the original signal from the latent representation. Unlike classical autoencoders, we adopt an asymmetric design that allows the encoder to operate only on the partial, observed signal (without ma",
+            "relevant": false
+          },
+          {
+            "file": "2005.12872.pdf",
+            "score": 0.87439,
+            "page": 17,
+            "snippet": ". Ghazvininejad, M., Levy, O., Liu, Y., Zettlemoyer, L.: Mask-predict: Parallel decoding of conditional masked language models. arXiv:1904.09324 (2019) 11. Glorot, X., Bengio, Y.: Understanding the difficulty of training deep feed",
+            "relevant": false
+          },
+          {
+            "file": "2407.21783.pdf",
+            "score": 0.87395,
+            "page": 78,
+            "snippet": "uli Luo, and Wenfeng Liang. Deepseek-coder-v2: Breaking the barrier of closed-source models in code intelligence, 2024. https://arxiv.org/abs/2406.11931. Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. Bert: Pre-",
+            "relevant": false
+          },
+          {
+            "file": "2301.12597.pdf",
+            "score": 0.87218,
+            "page": 2,
+            "snippet": "al., 2021; Wang et al., 2021b; Chen et al., 2022b), and more recently, the unified transformer architecture (Li et al., 2022; Wang et al., 2022b). Various pre-training objectives have also been proposed over the years, and have pr",
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "how can diffusion generate images by reversing the gradual addition of Gaussian noise?",
+        "expected": "2006.11239",
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "2006.11239.pdf",
+            "score": 0.87571,
+            "page": 2,
+            "snippet": "ll call a “diffusion model” for brevity) is a parameterized Markov chain trained using variational inference to produce samples matching the data after finite time. Transitions of this chain are learned to reverse a diffusion proc",
+            "relevant": true
+          },
+          {
+            "file": "2212.09748.pdf",
+            "score": 0.87237,
+            "page": 3,
+            "snippet": "e \u000fθ (xt ) and the ground truth sampled Gaussian noise \u000ft : Lsimple (θ) = ||\u000fθ (xt ) − \u000ft ||22 . But, in order to train diffusion models with a learned reverse process covariance Σθ , the full DKL term needs to be optimized. We fo",
+            "relevant": false
+          },
+          {
+            "file": "2010.02502.pdf",
+            "score": 0.87203,
+            "page": 2,
+            "snippet": "Published as a conference paper at ICLR 2021 Figure 1: Graphical models for diffusion (left) and non-Markovian (right) inference models. In Section 3, we generalize the forward diffusion process used by DDPMs, which is Markovian, ",
+            "relevant": false
+          },
+          {
+            "file": "2209.03003.pdf",
+            "score": 0.87193,
+            "page": 20,
+            "snippet": "ce speed by distilling the trajectories of a diffusion model into a series of conditional GANs. The truncated diffusion probabilistic model (TDPM) of [99] trains a GAN model as π0 so that the diffusion process can be truncated to ",
+            "relevant": false
+          },
+          {
+            "file": "2112.10752.pdf",
+            "score": 0.8666,
+            "page": 16,
+            "snippet": "guidance [32] as a measure to increase visual fidelity. • We conducted a user study (following the scheme suggested by Saharia et al [72]) which provides additional evaluation for our inpainting (Sec. 4.5) and superresolution mode",
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "clipped surrogate objective for policy gradient reinforcement learning",
+        "expected": "1707.06347",
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "1707.06347.pdf",
+            "score": 0.89781,
+            "page": 2,
+            "snippet": "it is appealing to perform multiple steps of optimization on this loss LP G using the same trajectory, doing so is not well-justified, and empirically it often leads to destructively large policy updates (see Section 6.1; results ",
+            "relevant": true
+          },
+          {
+            "file": "2605.30280.pdf",
+            "score": 0.87444,
+            "page": 14,
+            "snippet": "olicy Optimization (PPO) (Schulman et al., 2017) with Generalized Advantage Estimation (GAE) (Schulman et al., 2015) as the RL algorithm. Let πθ denote the current policy and πθold the policy that generated the rollout batch. The ",
+            "relevant": false
+          },
+          {
+            "file": "1801.01290.pdf",
+            "score": 0.8656,
+            "page": 9,
+            "snippet": "for deep reinforcement learning. In International Conference on Machine Learning (ICML), 2016. Nachum, O., Norouzi, M., Xu, K., and Schuurmans, D. Bridging the gap between value and policy based reinforcement learning. In Advances",
+            "relevant": false
+          },
+          {
+            "file": "2103.00020.pdf",
+            "score": 0.8568,
+            "page": 15,
+            "snippet": "15 Learning Transferable Visual Models From Natural Language Supervision Average on 7 natural distribution shift datasets (top-1, %) 100 Ideal robust model (y = x) Zero-Shot CLIP Standard ImageNet training Exisiting robustness tec",
+            "relevant": false
+          },
+          {
+            "file": "2508.10104.pdf",
+            "score": 0.85302,
+            "page": 9,
+            "snippet": "o larger models sizes. This is either due to issues with training stability (Darcet et al., 2025), or overly simplistic solutions that fail to capture the full complexity of the visual world. When trained at scale (Goyal et al., 2",
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "用孪生网络学习适合余弦相似度比较的句子表示",
+        "expected": "1908.10084",
+        "first_relevant_rank": null,
+        "top5": [
+          {
+            "file": "2606.19348.pdf",
+            "score": 0.8566,
+            "page": 58,
+            "snippet": "6.94 0 66.07 0 72.32 0 50.00 0 53.49 0 26.67 0 74.07 0 62.50 0 47.83 0 55.56 0 33.33 0 100.00 0 50.00 38.82 43.87 36.95 44.55 31.58 32.26 33.93 27.68 50.00 46.51 73.33 25.93 37.50 52.17 44.44 66.67 0.00 50.00 0.60 0.45 0.74 0.50 1",
+            "relevant": false
+          },
+          {
+            "file": "2501.12948.pdf",
+            "score": 0.85222,
+            "page": 75,
+            "snippet": "Table 27 | The CLUEWSC (Chinese Language Understanding Evaluation Benchmark - Winograd Schema Challenge) is a specialized task within the CLUE benchmark suite designed to evaluate a model’s commonsense reasoning and contextual und",
+            "relevant": false
+          },
+          {
+            "file": "2006.11239.pdf",
+            "score": 0.84903,
+            "page": 2,
+            "snippet": "p✓ (xt 1 |xt ) ! <latexit sha1_base64=\"l4LvSgM7PR7I/kkuy5soikK4gpU=\">AAAEoXictVLditNAFE7XqGv92a5eejOYLexKLU0VFKRQ9EYvhCrb3YUklOlk2g6dnzBzYrcb8zK+lU/gazhJK6atuiB4YODM+T/n+8YJZwY6nW+1vRvuzVu39+/U7967/+CgcfjwzKhUEzokiit9McaGcibpEBhwe",
+            "relevant": false
+          },
+          {
+            "file": "2005.11401.pdf",
+            "score": 0.84277,
+            "page": 13,
+            "snippet": "es 110–119, San Diego, California, June 2016. Association for Computational Linguistics. doi: 10.18653/v1/N16-1014. URL https://www.aclweb.org/anthology/ N16-1014. [34] Margaret Li, Jason Weston, and Stephen Roller. Acute-eval: Im",
+            "relevant": false
+          },
+          {
+            "file": "2307.15818.pdf",
+            "score": 0.84266,
+            "page": 3,
+            "snippet": "l combinations of objects and skills (Dasari and Gupta, 2021; Finn et al., 2017; James et al., 2018; Jang et al., 2021; Yu et al., 2018), to new goals or language instructions (Jang et al., 2021; Jiang et al., 2022; Liu et al., 20",
+            "relevant": false
+          }
+        ]
+      }
+    ],
+    "hit_at_1": 0.8333333333333334,
+    "hit_at_5": 0.8333333333333334
+  },
+  "image": {
+    "queries": [
+      {
+        "query": "一只斑马",
+        "expected": 22,
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "000000000034.jpg",
+            "score": 0.14282,
+            "relevant": true
+          },
+          {
+            "file": "000000000154.jpg",
+            "score": 0.13759,
+            "relevant": true
+          },
+          {
+            "file": "000000000136.jpg",
+            "score": 0.08369,
+            "relevant": false
+          },
+          {
+            "file": "000000000049.jpg",
+            "score": 0.07694,
+            "relevant": false
+          },
+          {
+            "file": "000000000359.jpg",
+            "score": 0.07309,
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "一只在草地上的大象",
+        "expected": 20,
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "000000000597.jpg",
+            "score": 0.12636,
+            "relevant": true
+          },
+          {
+            "file": "000000000312.jpg",
+            "score": 0.10507,
+            "relevant": true
+          },
+          {
+            "file": "000000000061.jpg",
+            "score": 0.10059,
+            "relevant": true
+          },
+          {
+            "file": "000000000263.jpg",
+            "score": 0.09512,
+            "relevant": true
+          },
+          {
+            "file": "000000000154.jpg",
+            "score": 0.0947,
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "a train on railroad tracks",
+        "expected": 6,
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "000000000071.jpg",
+            "score": 0.11846,
+            "relevant": true
+          },
+          {
+            "file": "000000000349.jpg",
+            "score": 0.10756,
+            "relevant": true
+          },
+          {
+            "file": "000000000151.jpg",
+            "score": 0.07812,
+            "relevant": true
+          },
+          {
+            "file": "000000000260.jpg",
+            "score": 0.04923,
+            "relevant": false
+          },
+          {
+            "file": "000000000540.jpg",
+            "score": 0.04864,
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "a person holding an umbrella",
+        "expected": 25,
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "000000000036.jpg",
+            "score": 0.12382,
+            "relevant": true
+          },
+          {
+            "file": "000000000569.jpg",
+            "score": 0.07887,
+            "relevant": false
+          },
+          {
+            "file": "000000000260.jpg",
+            "score": 0.078,
+            "relevant": false
+          },
+          {
+            "file": "000000000315.jpg",
+            "score": 0.07393,
+            "relevant": true
+          },
+          {
+            "file": "000000000326.jpg",
+            "score": 0.07234,
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "空中飞行的飞机",
+        "expected": 4,
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "000000000540.jpg",
+            "score": 0.09631,
+            "relevant": true
+          },
+          {
+            "file": "000000000472.jpg",
+            "score": 0.09447,
+            "relevant": true
+          },
+          {
+            "file": "000000000081.jpg",
+            "score": 0.09112,
+            "relevant": true
+          },
+          {
+            "file": "000000000247.jpg",
+            "score": 0.06685,
+            "relevant": true
+          },
+          {
+            "file": "000000000260.jpg",
+            "score": 0.05527,
+            "relevant": false
+          }
+        ]
+      },
+      {
+        "query": "a bathroom with a toilet",
+        "expected": 61,
+        "first_relevant_rank": 1,
+        "top5": [
+          {
+            "file": "000000000636.jpg",
+            "score": 0.10108,
+            "relevant": true
+          },
+          {
+            "file": "000000000560.jpg",
+            "score": 0.07292,
+            "relevant": true
+          },
+          {
+            "file": "000000000590.jpg",
+            "score": 0.07212,
+            "relevant": false
+          },
+          {
+            "file": "000000000208.jpg",
+            "score": 0.05215,
+            "relevant": false
+          },
+          {
+            "file": "000000000338.jpg",
+            "score": 0.0413,
+            "relevant": false
+          }
+        ]
+      }
+    ],
+    "hit_at_1": 1.0,
+    "hit_at_5": 1.0
+  }
+}

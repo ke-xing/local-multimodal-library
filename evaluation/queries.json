@@ -1,0 +1,15 @@
+{
+  "paper": [
+    ["通过残差连接训练非常深的卷积网络进行图像识别", "1512.03385"],
+    ["完全使用自注意力、取消循环层的机器翻译架构", "1706.03762"],
+    ["masked language modeling and next sentence prediction for bidirectional pretraining", "1810.04805"],
+    ["how can diffusion generate images by reversing the gradual addition of Gaussian noise?", "2006.11239"],
+    ["clipped surrogate objective for policy gradient reinforcement learning", "1707.06347"],
+    ["用孪生网络学习适合余弦相似度比较的句子表示", "1908.10084"]
+  ],
+  "image": [
+    ["一只斑马", 22], ["一只在草地上的大象", 20],
+    ["a train on railroad tracks", 6], ["a person holding an umbrella", 25],
+    ["空中飞行的飞机", 4], ["a bathroom with a toilet", 61]
+  ]
+}

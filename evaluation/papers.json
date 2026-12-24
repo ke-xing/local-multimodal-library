@@ -1,0 +1,202 @@
+[
+  {
+    "title": "Deep Residual Learning for Image Recognition",
+    "arxiv": "1512.03385"
+  },
+  {
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "arxiv": "2010.11929"
+  },
+  {
+    "title": "You Only Look Once: Unified, Real-Time Object Detection",
+    "arxiv": "1506.02640"
+  },
+  {
+    "title": "End-to-End Object Detection with Transformers",
+    "arxiv": "2005.12872"
+  },
+  {
+    "title": "Mask R-CNN",
+    "arxiv": "1703.06870"
+  },
+  {
+    "title": "Masked Autoencoders Are Scalable Vision Learners",
+    "arxiv": "2111.06377"
+  },
+  {
+    "title": "DINOv2: Learning Robust Visual Features without Supervision",
+    "arxiv": "2304.07193"
+  },
+  {
+    "title": "DINOv3",
+    "arxiv": "2508.10104"
+  },
+  {
+    "title": "Segment Anything",
+    "arxiv": "2304.02643"
+  },
+  {
+    "title": "SAM 3: Segment Anything with Concepts",
+    "arxiv": "2511.16719"
+  },
+  {
+    "title": "Attention Is All You Need",
+    "arxiv": "1706.03762"
+  },
+  {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "arxiv": "1810.04805"
+  },
+  {
+    "title": "Language Models are Few-Shot Learners",
+    "arxiv": "2005.14165"
+  },
+  {
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "arxiv": "1908.10084"
+  },
+  {
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "arxiv": "2004.04906"
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "arxiv": "2005.11401"
+  },
+  {
+    "title": "The Llama 3 Herd of Models",
+    "arxiv": "2407.21783"
+  },
+  {
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "arxiv": "2501.12948"
+  },
+  {
+    "title": "Qwen3 Technical Report",
+    "arxiv": "2505.09388"
+  },
+  {
+    "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+    "arxiv": "2606.19348"
+  },
+  {
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "arxiv": "2103.00020"
+  },
+  {
+    "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+    "arxiv": "2201.12086"
+  },
+  {
+    "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+    "arxiv": "2301.12597"
+  },
+  {
+    "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+    "arxiv": "2204.14198"
+  },
+  {
+    "title": "Visual Instruction Tuning",
+    "arxiv": "2304.08485"
+  },
+  {
+    "title": "Sigmoid Loss for Language Image Pre-Training",
+    "arxiv": "2303.15343"
+  },
+  {
+    "title": "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+    "arxiv": "2311.06242"
+  },
+  {
+    "title": "GPT-4 Technical Report",
+    "arxiv": "2303.08774"
+  },
+  {
+    "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+    "arxiv": "2502.14786"
+  },
+  {
+    "title": "Qwen3-VL Technical Report",
+    "arxiv": "2511.21631"
+  },
+  {
+    "title": "Auto-Encoding Variational Bayes",
+    "arxiv": "1312.6114"
+  },
+  {
+    "title": "Generative Adversarial Networks",
+    "arxiv": "1406.2661"
+  },
+  {
+    "title": "Denoising Diffusion Probabilistic Models",
+    "arxiv": "2006.11239"
+  },
+  {
+    "title": "Denoising Diffusion Implicit Models",
+    "arxiv": "2010.02502"
+  },
+  {
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "arxiv": "2112.10752"
+  },
+  {
+    "title": "Scalable Diffusion Models with Transformers",
+    "arxiv": "2212.09748"
+  },
+  {
+    "title": "Flow Matching for Generative Modeling",
+    "arxiv": "2210.02747"
+  },
+  {
+    "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+    "arxiv": "2209.03003"
+  },
+  {
+    "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "arxiv": "2503.20314"
+  },
+  {
+    "title": "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+    "arxiv": "2607.19064"
+  },
+  {
+    "title": "Playing Atari with Deep Reinforcement Learning",
+    "arxiv": "1312.5602"
+  },
+  {
+    "title": "Proximal Policy Optimization Algorithms",
+    "arxiv": "1707.06347"
+  },
+  {
+    "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+    "arxiv": "1801.01290"
+  },
+  {
+    "title": "World Models",
+    "arxiv": "1803.10122"
+  },
+  {
+    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "arxiv": "2307.15818"
+  },
+  {
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "arxiv": "2406.09246"
+  },
+  {
+    "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+    "arxiv": "2410.24164"
+  },
+  {
+    "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+    "arxiv": "2506.09985"
+  },
+  {
+    "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+    "arxiv": "2603.14482"
+  },
+  {
+    "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+    "arxiv": "2605.30280"
+  }
+]

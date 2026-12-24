@@ -1,0 +1,7 @@
+torch>=2.4
+transformers==5.2.0
+torchvision
+Pillow>=10
+numpy>=1.26
+sentencepiece
+protobuf
