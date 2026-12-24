@@ -2,7 +2,7 @@
 
 用中文或英文描述查找本地论文与图片。论文结果包含 PDF 路径、页码及相关原文；图片结果返回与描述最接近的照片。单篇或整批 PDF 可按用户给定的主题移动到子文件夹。
 
-[演示报告（PDF）](report.pdf) · [查询与逐条评测结果](results/retrieval.json) · [命令行运行记录](results/demo.json)
+[实验报告（PDF，含运行截图）](report.pdf) · [可编辑报告（Word）](report.docx) · [查询与逐条评测结果](results/retrieval.json) · [命令行运行记录](results/demo.json) · [三种论文排序与图像前五精度](results/comparison.json)
 
 ## 安装
 
@@ -48,6 +48,7 @@ python evaluation/download_data.py demo-data
 python main.py index_papers demo-data/papers
 python main.py index_images demo-data/coco128/images/train2017
 python evaluation/evaluate.py --db .mm-library/index.sqlite3 --labels demo-data/coco128/labels/train2017
+python evaluation/compare_rankings.py --db .mm-library/index.sqlite3 --labels demo-data/coco128/labels/train2017
 ```
 
 参考集包含附录中的 50 篇论文与全部 128 张 COCO128 图片。`evaluation/queries.json` 固定了 6 条论文查询和 6 条图像查询。论文按预设 arXiv 编号判断命中，图像按 COCO 实例类别判断。COCO 标注只在评估脚本中读取。[COCO128 数据说明](https://docs.ultralytics.com/datasets/detect/coco128/)

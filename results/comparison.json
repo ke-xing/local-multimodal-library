@@ -1,0 +1,204 @@
+{
+  "paper": [
+    {
+      "query": "通过残差连接训练非常深的卷积网络进行图像识别",
+      "target": "1512.03385",
+      "methods": {
+        "peak": {
+          "rank": 3,
+          "first": "2103.00020",
+          "first_score": 0.8601387739181519,
+          "target_score": 0.8581355810165405
+        },
+        "opening": {
+          "rank": 1,
+          "first": "1512.03385",
+          "first_score": 0.8382053375244141,
+          "target_score": 0.8382053375244141
+        },
+        "combined": {
+          "rank": 1,
+          "first": "1512.03385",
+          "first_score": 0.8521565079689025,
+          "target_score": 0.8521565079689025
+        }
+      }
+    },
+    {
+      "query": "完全使用自注意力、取消循环层的机器翻译架构",
+      "target": "1706.03762",
+      "methods": {
+        "peak": {
+          "rank": 1,
+          "first": "1706.03762",
+          "first_score": 0.8777090311050415,
+          "target_score": 0.8777090311050415
+        },
+        "opening": {
+          "rank": 1,
+          "first": "1706.03762",
+          "first_score": 0.8376540541648865,
+          "target_score": 0.8376540541648865
+        },
+        "combined": {
+          "rank": 1,
+          "first": "1706.03762",
+          "first_score": 0.865692538022995,
+          "target_score": 0.865692538022995
+        }
+      }
+    },
+    {
+      "query": "masked language modeling and next sentence prediction for bidirectional pretraining",
+      "target": "1810.04805",
+      "methods": {
+        "peak": {
+          "rank": 1,
+          "first": "1810.04805",
+          "first_score": 0.9345736503601074,
+          "target_score": 0.9345736503601074
+        },
+        "opening": {
+          "rank": 1,
+          "first": "1810.04805",
+          "first_score": 0.8847402930259705,
+          "target_score": 0.8847402930259705
+        },
+        "combined": {
+          "rank": 1,
+          "first": "1810.04805",
+          "first_score": 0.9196236431598663,
+          "target_score": 0.9196236431598663
+        }
+      }
+    },
+    {
+      "query": "how can diffusion generate images by reversing the gradual addition of Gaussian noise?",
+      "target": "2006.11239",
+      "methods": {
+        "peak": {
+          "rank": 1,
+          "first": "2006.11239",
+          "first_score": 0.8935872316360474,
+          "target_score": 0.8935872316360474
+        },
+        "opening": {
+          "rank": 5,
+          "first": "2010.02502",
+          "first_score": 0.8584003448486328,
+          "target_score": 0.8339970111846924
+        },
+        "combined": {
+          "rank": 1,
+          "first": "2006.11239",
+          "first_score": 0.8757101655006407,
+          "target_score": 0.8757101655006407
+        }
+      }
+    },
+    {
+      "query": "clipped surrogate objective for policy gradient reinforcement learning",
+      "target": "1707.06347",
+      "methods": {
+        "peak": {
+          "rank": 1,
+          "first": "1707.06347",
+          "first_score": 0.9064168930053711,
+          "target_score": 0.9064168930053711
+        },
+        "opening": {
+          "rank": 1,
+          "first": "1707.06347",
+          "first_score": 0.8777289390563965,
+          "target_score": 0.8777289390563965
+        },
+        "combined": {
+          "rank": 1,
+          "first": "1707.06347",
+          "first_score": 0.8978105068206785,
+          "target_score": 0.8978105068206785
+        }
+      }
+    },
+    {
+      "query": "用孪生网络学习适合余弦相似度比较的句子表示",
+      "target": "1908.10084",
+      "methods": {
+        "peak": {
+          "rank": 32,
+          "first": "2501.12948",
+          "first_score": 0.8764055967330933,
+          "target_score": 0.8407995700836182
+        },
+        "opening": {
+          "rank": 3,
+          "first": "2006.11239",
+          "first_score": 0.827497661113739,
+          "target_score": 0.8104707598686218
+        },
+        "combined": {
+          "rank": 17,
+          "first": "2606.19348",
+          "first_score": 0.8566030085086822,
+          "target_score": 0.8317009270191192
+        }
+      }
+    }
+  ],
+  "image": [
+    {
+      "query": "一只斑马",
+      "class_id": 22,
+      "positives": 2,
+      "relevant_in_top5": 2,
+      "precision_at_5": 0.4,
+      "random_hit_at_1": 0.015625,
+      "random_hit_at_5": 0.07689468503937003
+    },
+    {
+      "query": "一只在草地上的大象",
+      "class_id": 20,
+      "positives": 4,
+      "relevant_in_top5": 4,
+      "precision_at_5": 0.8,
+      "random_hit_at_1": 0.03125,
+      "random_hit_at_5": 0.14898481439820022
+    },
+    {
+      "query": "a train on railroad tracks",
+      "class_id": 6,
+      "positives": 4,
+      "relevant_in_top5": 3,
+      "precision_at_5": 0.6,
+      "random_hit_at_1": 0.03125,
+      "random_hit_at_5": 0.14898481439820022
+    },
+    {
+      "query": "a person holding an umbrella",
+      "class_id": 25,
+      "positives": 4,
+      "relevant_in_top5": 2,
+      "precision_at_5": 0.4,
+      "random_hit_at_1": 0.03125,
+      "random_hit_at_5": 0.14898481439820022
+    },
+    {
+      "query": "空中飞行的飞机",
+      "class_id": 4,
+      "positives": 5,
+      "relevant_in_top5": 4,
+      "precision_at_5": 0.8,
+      "random_hit_at_1": 0.0390625,
+      "random_hit_at_5": 0.1832999428498857
+    },
+    {
+      "query": "a bathroom with a toilet",
+      "class_id": 61,
+      "positives": 2,
+      "relevant_in_top5": 2,
+      "precision_at_5": 0.4,
+      "random_hit_at_1": 0.015625,
+      "random_hit_at_5": 0.07689468503937003
+    }
+  ]
+}
